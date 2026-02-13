@@ -1,0 +1,7 @@
+{
+  "name": "Sparkle Dental Clinic",
+  "description": "A modern, professional dental clinic web application featuring appointment booking with OTP verification, service showcases, and dental health resources.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
